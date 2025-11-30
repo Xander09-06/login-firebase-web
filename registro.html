@@ -1,0 +1,25 @@
+<!DOCTYPE html> 
+<html lang="es"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registro</title> 
+<link rel="stylesheet" href="css/estilos.css"> 
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script> 
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script> 
+</head> 
+<body> 
+<div class="container">
+<h2>Crear Cuenta</h2> 
+<form id="registroForm"> 
+<input type="email" id="emailRegistro" placeholder="Correo electrónico" required> 
+<input type="password" id="passwordRegistro" placeholder="Contraseña (mínimo 6 caracteres)" required minlength="6"> 
+<input type="password" id="passwordConfirm" placeholder="Confirmar contraseña" required minlength="6"> 
+<button type="submit">Registrarse</button> 
+</form> 
+<p id="mensajeRegistro"></p>
+<p class="link-text">¿Ya tienes cuenta? <a href="index.html">Inicia sesión aquí</a></p>
+</div>
+<script src="js/registro.js"></script> 
+</body> 
+</html>
